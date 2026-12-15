@@ -1,6 +1,4 @@
 # AgentWatch
-SOC-style detection and monitoring for AI agents (early concept)
-# AgentWatch
 
 SOC-style detection and monitoring for AI agents. **Status: early concept, work in progress.**
 
@@ -13,6 +11,14 @@ Companies are deploying LLM agents with tools (email, files, code execution) fas
 - Examples: prompt injection in retrieved content, abnormal tool calls, data exfiltration through tool arguments
 - Alerts sent to a SIEM such as Wazuh
 - Human-in-the-loop: AgentWatch recommends, and an analyst decides
+## Design goal: fewer, better alerts
+SOC analysts face thousands of alerts, many of them false positives. AgentWatch is designed around one question: which alert matters?
+
+- Correlates events from one agent session into a single incident timeline
+- Scores risk across a chain of signals instead of alerting on single events
+- Learns each agent's normal tool usage to reduce false positives
+- Explains every alert: what happened, why it fired, the evidence, and the next step
+- Publishes measured results: events to alerts to incidents, and the false-positive rate
 
 ## Roadmap
 - [ ] Log schema
