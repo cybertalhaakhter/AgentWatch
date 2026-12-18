@@ -1,0 +1,6 @@
+{
+  "trusted_domains": ["company.example"],
+  "baselines": {
+    "assistant-1": ["search_web", "read_file", "send_email", "summarize"]
+  }
+}
